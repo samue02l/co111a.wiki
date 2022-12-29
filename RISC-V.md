@@ -12,3 +12,14 @@ RISC全名是（Reduced Instruction set computer）,是一個簡單的指令集�
 ### 浮點運算單元
 * 多出 32 個浮點暫存器 (f0-f31)
 
+## RISC-V 指令集
+* RV32I：基礎整數指令集 (固定不變)
+* RV32M：乘法和除法
+* RV32F：單精度浮點操作（和 RV32D:雙精度浮點操作）
+* RV32A：原子操作
+* RV32C：可選的壓缩擴展 (對應 32 位元的 RV32G)
+* RV32B：基本擴展
+* RV32V：向量擴展（SIMD）指令
+* RV64G：RISC-V 的 64 位地址版本
+
+`含乘除法的指令集 example:(RV32IM = RV32I + RV32M)`
