@@ -1,6 +1,10 @@
 ## RISC-V 處理器
-RISC全名是（Reduced Instruction set computer）,是一個簡單的指令集電腦
-> 優點：
+RISC全名是（Reduced Instruction set computer）,念作'risk-five'。是一個簡單的指令集電腦
+> RISC-V的特點：
+* 穩定
+* 可以把一個系統區分成一小塊來做分析
+
+> RISC-V的優點：
 * 架構簡單
 * 成本很低
 * 電晶體的面積越小，功能消耗越少
@@ -9,8 +13,13 @@ RISC全名是（Reduced Instruction set computer）,是一個簡單的指令集�
 * 暫存器都有自己的ABI Name
 * 內含 32 個整數暫存器 (x0-x31)
 *  RISC-V 的 PC 不屬於 x0-x31，是一個獨立的暫存器
-### 浮點運算單元
+>浮點運算單元
 * 多出 32 個浮點暫存器 (f0-f31)
+
+>常見的ISA
+* X86
+* ARM
+* RISC-V
 
 ## RISC-V 指令集
 * RV32I：基礎整數指令集 (固定不變)
