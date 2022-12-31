@@ -23,3 +23,8 @@ RISC全名是（Reduced Instruction set computer）,是一個簡單的指令集�
 * RV64G：RISC-V 的 64 位地址版本
 
 `含乘除法的指令集 example:(RV32IM = RV32I + RV32M)`
+
+## RISC-V 中斷與異常
+### CSR 暫存器
+全名是（Control and status registers) 
+* 記錄處理器的狀況
