@@ -37,3 +37,6 @@ RISC全名是（Reduced Instruction set computer）,念作'risk-five'。是一�
 ### CSR 暫存器
 全名是（Control and status registers) 
 * 記錄處理器的狀況
+
+### 壓縮指令集
+* RISC-V有16, 32, 48, 64 等格式的指令
