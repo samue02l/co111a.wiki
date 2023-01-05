@@ -1,5 +1,6 @@
 ## RISC-V 處理器
-RISC全名是（Reduced Instruction set computer）,念作'risk-five'。是一個簡單的指令集電腦
+* RISC-V是指令集，RISC全名是（Reduced Instruction set computer）,是屬於cpu指令集架構的架構之一
+* 念作'risk-five'。是一個簡單的指令集電腦
 > RISC-V的特點：
 * 穩定
 * 可以把一個系統區分成一小塊來做分析
